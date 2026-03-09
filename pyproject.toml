@@ -1,0 +1,17 @@
+[project]
+name = "nice-etl"
+version = "0.1.0"
+description = "JSON → RDF pipeline for NICE guidance documents"
+requires-python = ">=3.12"
+dependencies = [
+    "rdflib>=7.1",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.3",
+    "pandas>=2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "jupyter>=1.1",
+]
