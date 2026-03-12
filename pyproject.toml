@@ -8,6 +8,7 @@ dependencies = [
     "beautifulsoup4>=4.12",
     "lxml>=5.3",
     "pandas>=2.0",
+    "pyshacl>=0.25",
 ]
 
 [dependency-groups]
